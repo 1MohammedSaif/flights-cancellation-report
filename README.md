@@ -14,15 +14,22 @@ This project demonstrates a complete machine learning pipeline including:
 
 ## Dataset
 
-- **Source**: `flights.csv`
-- **Records**: 1,000 flight records
+- **Source**: [Kaggle USDOT Flight Delays](https://www.kaggle.com/datasets/usdot/flight-delays?select=flights.csv)
+- **Records**: 1,000 flight records (subset)
 - **Target Variable**: Cancelled (binary classification)
+
+**Important:** The `flights.csv` file is not included in the repository due to file size. You must download it manually:
+
+1. Visit: https://www.kaggle.com/datasets/usdot/flight-delays?select=flights.csv
+2. Download `flights.csv`
+3. Place it in the project root directory (same folder as the notebook)
+4. Run the notebook
 
 ## Project Structure
 
 ```
 Flights Cancellation Report/
-├── Practical_10_FDS.ipynb       # Main Jupyter notebook
+├── flights_cancellation.ipynb       # Main Jupyter notebook
 ├── README.md                      # Project documentation
 ├── requirements.txt               # Python dependencies
 └── .gitignore                     # Git ignore rules
